@@ -17,7 +17,7 @@
   <a href="https://georca.com">Website</a> ·
   <a href="https://x.com/GEOrca_ai">X</a> ·
   <a href="https://www.youtube.com/@GEOrca_ai">YouTube</a> ·
-  <a href="https://www.facebook.com/GEOrcaAI">Facebook</a>
+  <a href="https://www.facebook.com/georcahq">Facebook</a>
 </p>
 
 ---
@@ -33,4 +33,4 @@ Small utilities live in our [gists](https://gist.github.com/georca-ai).
 
 ### Want the full picture?
 
-Start with a free snapshot of your brand at **[georca.com](https://georca.com)**.
+Start for free at **[georca.com](https://georca.com)**.
